@@ -67,6 +67,8 @@ _`user_id` references `users` table_
 * `id`: Integer, primary key
 * `playlist_id`: Integer, foreign key
 * `song_id`: Integer, foreign key
+* `created_at`: Datetime, not null
+* `updated_at`: Datetime, not null
 
 _`playlist_id` references `playlists` table_ <br>
 _`song_id` references `songs` table_
