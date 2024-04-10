@@ -76,4 +76,7 @@ _`song_id` references `songs` table_
 
 ***
 
+
+## `Database Schema Diagram`   
+
 ![image](https://github.com/bcjumpman/Group_Python_Project/assets/29231908/07bff9cc-98b1-465a-939b-2f658b14b0ac)
