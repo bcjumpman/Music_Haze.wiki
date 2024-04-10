@@ -8,7 +8,7 @@
 * `first_name`: String, not null
 * `last_name`: String, not null
 * `is_artist`: Boolean, not null
-* `artist_name`: String, not null
+* `artist_name`: String, not null, unique
 * `artist_country`: String, not null
 * `artist_bio`: Text, not null
 * `created_at`: Datetime, not null
