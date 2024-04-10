@@ -24,6 +24,7 @@
 * `duration`: Integer, not null
 * `cover_art`: String, not null
 * `plays`: Integer
+* `genres`: String, not null
 * `created_at`: Datetime, not null
 * `updated_at`: Datetime, not null
 
