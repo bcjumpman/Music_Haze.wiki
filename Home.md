@@ -1,5 +1,7 @@
 Welcome to the Group_Python_Project wiki!
 
+Brought to you by Austin, Kiante and Brian.
+
 # Feature List
 
 Music Haze, is a SoundCloud clone audio streaming service that enables its users to upload, promote, and share audio.
