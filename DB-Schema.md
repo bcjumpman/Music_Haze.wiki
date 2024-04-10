@@ -1,4 +1,5 @@
 
+
 ## Users
 * `id`: Integer, primary key
 * `email`: String, not null, unique
@@ -84,4 +85,4 @@ _`song_id` references `songs` table_
 
 ## Database Schema Diagram   
 
-![Database Schema](https://github.com/bcjumpman/Group_Python_Project/assets/29231908/8de44b0f-2527-4368-9e81-5db7b8979509)
+![Database Schema](https://github.com/bcjumpman/Group_Python_Project/assets/29231908/103f0c6b-eb79-4d08-ac04-d770727b9900)
