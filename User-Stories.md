@@ -9,7 +9,7 @@
   * When I'm on the `/signup` page:
      * I can enter my username, password, email, first name, and last name.
      * I must answer if I'm an artist or not:
-        * If yes, I must fill out my artist name, country and bio.
+        * If yes, I must fill out my artist name, country, and bio.
      * If sign-up is successful, redirect to `/home`.
   * If data is incomplete or invalid:
      * The validation errors should be displayed next to the input and the submit button should not be clickable.
@@ -34,7 +34,18 @@
 
 ## Home 
 * As a logged in user, I should see a navigation bar that has a home button, search bar, and profile button that has a dropdown menu to view my playlists, likes, and log out.
+  * The navigation bar can also be seen on all pages.
 
 * As a logged in user, I should see a music player that can start, stop, and move to the next, or previous songs.
   * Within the music player, I have the ability to like a song.
     * When liking a song, a pop-up should appear confirming my selection.
+  * The music player can also be seen on all pages.
+
+* As a logged in user, I can see the top three playlists and ten of the most-liked songs.
+
+## Home (Creator ver)
+* As a logged in creator, I can see everything listed above, alongside a few other features.
+  * I can view the latest five comments on my songs.
+  * I can view which of my songs were most-liked (top five).
+  * I can view the number of plays on my top five songs.
+
