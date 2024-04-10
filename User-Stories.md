@@ -71,10 +71,17 @@
 
 ***
 
+## Artist Songs ("/{artist_name}/songs")
+* 
+
+***
+
 ## Song ("/songs/{song_id}")
 * After clicking on a song (as a user or creator), I can view the song's details such as the title, how long the song is, the cover art, how many plays and likes it's received, and any comments on it.
 
 ***
 
 ## Create New Song ("/songs/new_song")
-* After clicking on "create a new song" as a logged in creator, I am sent to a new form
+* After clicking on "create a new song" as a logged in creator, I am sent to a new form.
+
+## Playlists ("
