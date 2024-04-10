@@ -4,7 +4,6 @@
 # Users
 * As a user who is not logged in and arrives on the landing page, I can log in or sign-up and view the hero image.
 
-
 ## Sign Up
 * As an unregistered and unauthorized user, I can sign up for the website via sign-up form.
   * When I'm on the `/signup` page:
@@ -25,3 +24,10 @@
   * If data is incomplete or invalid:
      * The validation errors should be displayed next to the input and the login button should not be clickable.
      * The button should remain unclickable until the validation errors are handled.
+
+## `/home` 
+* As an authorized user, I should see a navigation bar that has a home button, search bar, and profile button that has a dropdown menu to view my playlists, likes, and log out.
+
+* As an authorized user, I should see a music player that can start, stop, and move to the next, or previous songs.
+  * Within the music player, I have the ability to like a song.
+    * When liking a song, a pop-up should appear confirming my selection.
