@@ -11,9 +11,17 @@
      * I can enter my username, password, email, first name, and last name.
      * I must answer if I'm an artist or not:
         * If yes, I must fill out my artist name, country and bio.
-     * If sign-up is successful, redirect to `/home`
+     * If sign-up is successful, redirect to `/home`.
   * If data is incomplete or invalid:
-     * The validation errors should be displayed next to the input and the submit button should not be clickable
-     * The button should remain unclickable until the validation errors are handled
+     * The validation errors should be displayed next to the input and the submit button should not be clickable.
+     * The button should remain unclickable until the validation errors are handled.
 
 ## Log in
+* As an unregistered and unauthorized user, I can log in to the website via modal.
+  * When the modal is open: 
+    * I should be able to enter a valid email or username and password.
+    * If I do not have either of these, I should see a sign-up button.
+      * If login is successful, redirect to `/home`.
+  * If data is incomplete or invalid:
+     * The validation errors should be displayed next to the input and the login button should not be clickable.
+     * The button should remain unclickable until the validation errors are handled.
