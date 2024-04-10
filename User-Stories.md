@@ -2,7 +2,7 @@
 * A user story is an informal, general explanation of a software feature written from the perspective of the end user. Its purpose is to articulate how a software feature will provide significance to the customer.
 
 # Users
-* As a user who is not logged in and arrives on the landing page, I can log in or sign-up and view the hero image.
+* As a user who is not logged in and arrives on the landing page, I can log in, sign-up or proceed as demo user.
 
 ## Sign Up
 * As an unregistered and unauthorized user, I can sign up for the website via sign-up form.
@@ -15,7 +15,7 @@
      * The validation errors should be displayed next to the input and the submit button should not be clickable.
      * The button should remain unclickable until the validation errors are handled.
 
-## Log in
+## Log In
 * As an unregistered and unauthorized user, I can log in to the website via modal.
   * When the modal is open: 
     * I should be able to enter a valid email or username and password.
@@ -25,9 +25,16 @@
      * The validation errors should be displayed next to the input and the login button should not be clickable.
      * The button should remain unclickable until the validation errors are handled.
 
-## Home 
-* As an authorized user, I should see a navigation bar that has a home button, search bar, and profile button that has a dropdown menu to view my playlists, likes, and log out.
+## Log Out
+* As a logged in user, I have the ability to log out via any page by clicking on the profile button.
+  * After logging out, I should be redirected to the `/`.
 
-* As an authorized user, I should see a music player that can start, stop, and move to the next, or previous songs.
+## Demo User
+* Once the Demo User button is clicked, I have the ability to test the site's features and functionality.  
+
+## Home 
+* As a logged in user, I should see a navigation bar that has a home button, search bar, and profile button that has a dropdown menu to view my playlists, likes, and log out.
+
+* As a logged in user, I should see a music player that can start, stop, and move to the next, or previous songs.
   * Within the music player, I have the ability to like a song.
     * When liking a song, a pop-up should appear confirming my selection.
