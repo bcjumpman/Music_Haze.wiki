@@ -33,7 +33,7 @@
 * Once the Demo User button is clicked, I have the ability to test the site's features and functionality.  
 
 ## Home 
-* As a logged in user, I should see a navigation bar that has a home button, search bar, and profile button that has a dropdown menu to view my playlists, likes, and log out.
+* As a logged in user, I should see a navigation bar that has a home button, search bar, and profile button that has a dropdown menu to view my playlists, likes, and log out option.
   * The navigation bar can also be seen on all pages.
 
 * As a logged in user, I should see a music player that can start, stop, and move to the next, or previous songs.
@@ -41,7 +41,7 @@
     * When liking a song, a pop-up should appear confirming my selection.
   * The music player can also be seen on all pages.
 
-* As a logged in user, I can see the top three playlists and ten of the most-liked songs.
+* As a logged in user, I can see what was recently played, and then all songs currently on the database.
 
 ## Home (Creator ver)
 * As a logged in creator, I can see everything listed above, alongside a few other features.
@@ -49,3 +49,4 @@
   * I can view which of my songs were most-liked (top five).
   * I can view the number of plays on my top five songs.
 
+## 
