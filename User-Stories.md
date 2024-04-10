@@ -13,5 +13,7 @@
         * If yes, I must fill out my artist name, country and bio.
      * If sign-up is successful, redirect to `/home`
   * If data is incomplete or invalid:
-     * The validation errors should be displayed next to the input
-     * The submit button should be not clickable/ greyed out until validation errors are handled
+     * The validation errors should be displayed next to the input and the submit button should not be clickable
+     * The button should remain unclickable until the validation errors are handled
+
+## Log in
