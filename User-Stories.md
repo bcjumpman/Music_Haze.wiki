@@ -1,10 +1,9 @@
-# Summary
-* A user story is an informal, general explanation of a software feature written from the perspective of the end user. Its purpose is to articulate how a software feature will provide significance to the customer.
-
-# Users
+# Users ("/")
 * As a user who is not logged in and arrives on the landing page, I can log in, sign-up or proceed as demo user.
 
-## Sign Up
+***
+
+## Sign Up ("/signup")
 * As an unregistered and unauthorized user, I can sign up for the website via sign-up form.
   * When I'm on the `/signup` page:
      * I can enter my username, password, email, first name, and last name.
@@ -15,7 +14,9 @@
      * The validation errors should be displayed next to the input and the submit button should not be clickable.
      * The button should remain unclickable until the validation errors are handled.
 
-## Log In
+***
+
+## Log In ("/login")
 * As an unregistered and unauthorized user, I can log in to the website via modal.
   * When the modal is open: 
     * I should be able to enter a valid email or username and password.
@@ -25,15 +26,21 @@
      * The validation errors should be displayed next to the input and the login button should not be clickable.
      * The button should remain unclickable until the validation errors are handled.
 
+***
+
 ## Log Out
 * As a logged in user, I have the ability to log out via any page by clicking on the profile button.
   * After logging out, I should be redirected to the `/`.
 
-## Demo User
+***
+
+## Demo User ("/demo")
 * Once the Demo User button is clicked, I have the ability to test the site's features and functionality.  
 
-## Home 
-* As a logged in user, I should see a navigation bar that has a home button, search bar, and profile button that has a dropdown menu to view my playlists, likes, and log out option.
+***
+
+## Home ("/home")
+* As a logged in user, I should see a navigation bar that has a home button, search bar, all songs, and profile button that has a dropdown menu to view my playlists, likes, comments, and log out option.
   * The navigation bar can also be seen on all pages.
 
 * As a logged in user, I should see a music player that can start, stop, and move to the next, or previous songs.
@@ -41,12 +48,33 @@
     * When liking a song, a pop-up should appear confirming my selection.
   * The music player can also be seen on all pages.
 
-* As a logged in user, I can see what was recently played, and then all songs currently on the database.
+* As a logged in user, I can see three songs that were recently played and an assortment of other random songs according to the genre most listened to by the user.
 
-## Home (Creator ver)
+***
+
+## Home (Creator ver) ("/home/{artist_name}")
 * As a logged in creator, I can see everything listed above, alongside a few other features.
   * I can view the latest five comments on my songs.
   * I can view which of my songs were most-liked (top five).
   * I can view the number of plays on my top five songs.
+  * I can view buttons that say "create a new song" and "delete a song."
 
-## 
+* The navigation bar is also expanded.
+  * As a logged in creator, I have the option to view all of my created songs and a "create a new song" option.
+
+***
+
+## Songs ("/songs")
+* After clicking on "all songs", I can view all of the songs on the platform.
+  * On this page, I can browse songs directly through a separate search bar.
+  * I have the option to order them either by date created, name, most liked, or length.
+
+***
+
+## Song ("/songs/{song_id}")
+* After clicking on a song (as a user or creator), I can view the song's details such as the title, how long the song is, the cover art, how many plays and likes it's received, and any comments on it.
+
+***
+
+## Create New Song ("/songs/new_song")
+* After clicking on "create a new song" as a logged in creator, I am sent to a new form
