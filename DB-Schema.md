@@ -17,6 +17,7 @@
 ## Songs
 * `id`: Integer, primary key
 * `user_id`: Integer, foreign key
+* `song_url`: String
 * `name`: String, not null
 * `duration`: Integer, not null
 * `cover_art`: String, not null
@@ -68,6 +69,7 @@ _`user_id` references `users` table_
 * `id`: Integer, primary key
 * `playlist_id`: Integer, foreign key
 * `song_id`: Integer, foreign key
+* `order`: Integer
 * `created_at`: Datetime, not null
 * `updated_at`: Datetime, not null
 
