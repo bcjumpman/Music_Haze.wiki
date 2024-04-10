@@ -25,7 +25,7 @@
      * The validation errors should be displayed next to the input and the login button should not be clickable.
      * The button should remain unclickable until the validation errors are handled.
 
-## `/home` 
+## Home 
 * As an authorized user, I should see a navigation bar that has a home button, search bar, and profile button that has a dropdown menu to view my playlists, likes, and log out.
 
 * As an authorized user, I should see a music player that can start, stop, and move to the next, or previous songs.
