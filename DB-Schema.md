@@ -29,7 +29,7 @@ _`user_id` references `users` table_
 
 ***
 
-## `Comments`
+## Comments
 * `id`: Integer, primary key
 * `user_id`: Integer, foreign key
 * `song_id`: Integer, foreign key
@@ -42,7 +42,7 @@ _`song_id` references `songs` table_
 
 ***
 
-## `Likes`
+## Likes
 * `id`: Integer, primary key
 * `user_id`: Integer, foreign key
 * `song_id`: Integer, foreign key
@@ -53,7 +53,7 @@ _`song_id` references `songs` table_
 
 ***
 
-## `Playlists`
+## Playlists
 * `id`: Integer, primary key
 * `user_id`: Integer, foreign key
 * `name`: String, not null, unique
@@ -64,7 +64,7 @@ _`user_id` references `users` table_
 
 ***
 
-## `Playlist_songs`
+## Playlist_songs
 * `id`: Integer, primary key
 * `playlist_id`: Integer, foreign key
 * `song_id`: Integer, foreign key
@@ -77,6 +77,6 @@ _`song_id` references `songs` table_
 ***
 
 
-## `Database Schema Diagram`   
+## Database Schema Diagram   
 
 ![image](https://github.com/bcjumpman/Group_Python_Project/assets/29231908/07bff9cc-98b1-465a-939b-2f658b14b0ac)
