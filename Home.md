@@ -23,7 +23,7 @@ Music Haze, is a SoundCloud clone audio streaming service that enables its users
 ## Likes
 
 * **CREATE**: Users should be able to like a song.
-* **READ**: Users should be able to view the likes on a song.
+* **READ**: Users should be able to view the number of likes on a song.
 * **DELETE**: Users should be able to unlike a song.
 
 ## Playlists
