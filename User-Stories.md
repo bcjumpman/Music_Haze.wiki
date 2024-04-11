@@ -1,10 +1,8 @@
-# Users ("/")
-* As a user who is not logged in and arrives on the landing page, I can log in, sign-up or proceed as demo user.
-
-***
+# Users
+As a user who is not logged in and arrives on the landing page, I can log in, sign up or proceed as a demo user.
 
 ## Sign Up ("/signup")
-* As an unregistered and unauthorized user, I can sign up for the website via sign-up form.
+* As an unregistered and unauthorized user, I can sign up for the website via a sign-up form.
   * When I'm on the `/signup` page:
      * I can enter my username, password, email, first name, and last name.
      * I must answer if I'm an artist or not:
@@ -13,8 +11,6 @@
   * If data is incomplete or invalid:
      * The validation errors should be displayed next to the input and the submit button should not be clickable.
      * The button should remain unclickable until the validation errors are handled.
-
-***
 
 ## Log In ("/login")
 * As an unregistered and unauthorized user, I can log in to the website via modal.
@@ -26,67 +22,63 @@
      * The validation errors should be displayed next to the input and the login button should not be clickable.
      * The button should remain unclickable until the validation errors are handled.
 
-***
-
 ## Log Out
-* As a logged in user, I have the ability to log out via any page by clicking on the profile button.
-  * After logging out, I should be redirected to the `/`.
-
-***
+* As a logged-in user, I can log out via any page by clicking on the profile button.
+  * After I log out, I should be redirected to the `/`.
 
 ## Demo User ("/demo")
-* Once the Demo User button is clicked, I have the ability to test the site's features and functionality.  
+* If I click the Demo User button, I can test the site's features and functionality.  
 
 ***
 
+# Landing Page ("/")
+This is what I will see upon first entering the site, and it will change depending on whether I log in as a regular user or an artist creator.
+
 ## Home ("/home")
-* As a logged in user, I should see a navigation bar that has a home button, search bar, all songs, and profile button that has a dropdown menu to view my playlists, likes, comments, and log out option.
+* As a logged-in user, I should see a navigation bar including a home button, search bar, "all songs" label, and profile button that has a dropdown menu to view my playlists, likes, comments, and a log-out button.
   * The navigation bar can also be seen on all pages.
 
-* As a logged in user, I should see a music player that can start, stop, and move to the next, or previous songs.
-  * Within the music player, I have the ability to like a song.
+* As a logged-in user, I should see a music player that can start, stop, and move to the next, or previous songs.
+  * Within the music player, I can like a song.
     * When liking a song, a pop-up should appear confirming my selection.
   * The music player can also be seen on all pages.
 
-* As a logged in user, I can see three songs that were recently played and an assortment of other random songs according to the genre most listened to by the user.
-
-***
+* As a logged-in user, I can see three recently played songs and an assortment of other random songs according to the genre most listened to by the user.
 
 ## Home (Artist ver) ("/home/{artist_name}")
-* As a logged in artist, I can see everything listed above, alongside a few other features.
+* As a logged-in artist, I can see everything listed above, alongside a few other features.
   * I can view the latest five comments on my songs.
-  * I can view which of my songs were most-liked (top five).
+  * I can view which of my songs were most liked (top five).
   * I can view the number of plays on my top five songs.
   * I can view buttons that say "create a new song" and "delete a song."
 
 * The navigation bar is also expanded.
-  * As a logged in artist, I have the option to view all of my created songs and a "create a new song" option.
+  * As a logged-in artist, I can view all my created songs and a "create a new song" option.
 
 ***
 
-## Songs ("/songs")
+# Songs
+I can view several pages that will display the songs on the platform in various ways.
+
+## All Songs ("/songs")
 * After clicking on "all songs", I can view all of the songs on the platform (as a user or artist).
   * On this page, I can browse songs directly through a separate search bar.
-  * I have the option to order them either by date created, name, most liked, or length.
-
-***
+  * I can order them either by date created, name, most liked, or length.
 
 ## Artist Songs ("/home/{artist_name}/songs")
-* After clicking on "my songs", it displays all the songs that the artist has created.
+* After clicking on "my songs", it displays all the songs the artist has created.
   * The "create a new song" button/link is also provided here.
   * There are also options to either update or delete a song.
-
-***
 
 ## Song ("/songs/{song_id}")
 * After clicking on a song (as a user or artist), I can view the song's details such as the title, how long the song is, the genre, the cover art, how many plays and likes it's received, and any comments on it.
 
-***
-
 ## Create New Song ("/songs/new_song")
-* After clicking on "create a new song" as a logged in artist, I am sent to a new form.
+* After clicking on "create a new song" as a logged-in artist, I am sent to a new form.
   * The form asks for the title, genre, and cover art.
   * The form also has a submit button.
     * After submitting, it redirects to the artist's page, with the new song added.
 
-## Playlists ("/")
+***
+
+# Playlists ("/")
