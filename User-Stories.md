@@ -27,12 +27,16 @@ As a user who is not logged in and arrives on the landing page, I can log in, si
   * After I log out, I should be redirected to the `/`.
 
 ## Update User Profile
-* As a logged-in user, I can change my profile account information.
+* As a logged-in user, I can change my profile account information after clicking a button that redirects me to a modal.
   * This includes my email address, username, password, profile image, first name, and last name.
     * If I am an artist, I can also change my artist name, biography, and country.
-      * After submission
+      * After submission, I am redirected to the present page with the information updated.
 
 ## Delete User Profile
+* I can click a button that redirects me to a deletion modal.
+  * The modal asks me if I want to delete my profile.
+    * If yes, the page refreshes, and I am redirected to the landing page with my account gone
+    * If no, I am redirected back to the present page with nothing changed. 
 
 ## Demo User ("/demo")
 * If I click the Demo User button, I can test the site's features and functionality.  
