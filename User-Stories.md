@@ -26,6 +26,14 @@ As a user who is not logged in and arrives on the landing page, I can log in, si
 * As a logged-in user, I can log out via any page by clicking on the profile button.
   * After I log out, I should be redirected to the `/`.
 
+## Update User Profile
+* As a logged-in user, I can change my profile account information.
+  * This includes my email address, username, password, profile image, first name, and last name.
+    * If I am an artist, I can also change my artist name, biography, and country.
+      * After submission
+
+## Delete User Profile
+
 ## Demo User ("/demo")
 * If I click the Demo User button, I can test the site's features and functionality.  
 
@@ -94,7 +102,7 @@ I can view several pages that will display the songs on the platform in various 
 ***
 
 # Comments
-With a user or creator account, I can do the following with comments: view ones that were already created, and create, update, or delete my own.
+As both a regular user and an artist creator, I can do the following with comments: view ones that were already created, and create, update, or delete my own.
 
 * In general, I can view comments created on a song's page.
   * There is a button that allows me to create my own comment on the page.
@@ -122,11 +130,11 @@ With a user or creator account, I can do the following with comments: view ones 
 ***
 
 # Likes
+As both a regular user and an artist creator, I can do the following with likes: view the number that a song has, leave one on a song, or remove it.
 
+* From the landing page or a song's page, I can see how many likes it has.
+  * Clicking on a symbol next to the number allows me to like that song.
+    * Clicking the symbol again allows me to take away the previous like given.
 
 ***
 
-# Playlists ("/playlists")
-As both a regular user and an artist creator, I can do the following with playlists: view ones that were already created, create or delete my own, and add or delete songs from them.
-
-* 
