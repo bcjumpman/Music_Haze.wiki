@@ -93,5 +93,7 @@ I can view several pages that will display the songs on the platform in various 
 
 ***
 
-# Playlists ("/")
-As both a regular user and an artist creator, I can create, view, and ____ my own playlists.
+# Playlists ("/playlists")
+As both a regular user and an artist creator, I can do the following with playlists: view ones that were already created, create or delete my own, and add or delete songs from them.
+
+* 
