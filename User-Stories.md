@@ -93,6 +93,39 @@ I can view several pages that will display the songs on the platform in various 
 
 ***
 
+# Comments
+With a user or creator account, I can do the following with comments: view ones that were already created, and create, update, or delete my own.
+
+* In general, I can view comments created on a song's page.
+  * There is a button that allows me to create my own comment on the page.
+  * If I have already left a comment, then I can also see buttons that allow me to either update or delete it.
+
+## Viewing Comments ("/comments")
+* After clicking on the "comments" option from the navigation bar, I am redirected to a page that shows all of the comments I have created.
+
+## Creating a New Comment("/comments/new")
+* I can click a button found on both the song's page and my comments page that redirects me to a new form.
+  * The form asks me to leave a message regarding the song.
+    * Upon submission, I am redirected to the song's page with the new comment included.
+
+## Updating Comments ("/comments/edit")
+* I can click a button found on both the song's page and my comments page that redirects me to a new form.
+  * The form operates similarly to the "Creating New Comment" form; the original data is still there, and I can change it accordingly.
+    * Upon submission, I am redirected to the song's page with the comment updated.
+
+## Deleting Comment
+* I can click a button found on both the song's page and my comments page that redirects me to a deletion modal.
+  * The modal asks me whether or not I want to delete the comment.
+    * If yes, the page refreshes with the comment in question no longer there.
+    * If no, I am redirected back to the page with nothing changed. 
+
+***
+
+# Likes
+
+
+***
+
 # Playlists ("/playlists")
 As both a regular user and an artist creator, I can do the following with playlists: view ones that were already created, create or delete my own, and add or delete songs from them.
 
