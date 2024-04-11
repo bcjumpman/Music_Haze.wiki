@@ -42,6 +42,7 @@ This is what I will see upon first entering the site, and it will change dependi
   * Within the music player, I can like a song.
     * When liking a song, a pop-up should appear confirming my selection.
   * The music player can also be seen on all pages.
+  * If I am not signed into an account, I can only access the songs directory; I cannot play or add songs.
 
 * As a logged-in user, I can see three recently played songs and an assortment of other random songs according to the genre most listened to by the user.
 
@@ -79,6 +80,18 @@ I can view several pages that will display the songs on the platform in various 
   * The form also has a submit button.
     * After submitting, it redirects to the artist's page, with the new song added.
 
+## Update Song ("/songs/update_song")
+* In the "Artist Songs" page, I can click a button that redirects me to a new form.
+  * The form operates similarly to the "Create New Song" form; the original data is still there, and I can change it accordingly.
+    * Upon submission, I am redirected to the artist's page, with the new song updated.
+
+## Delete Song
+* In the "Artist Songs" page, I can click a button that redirects me to a deletion modal.
+  * The modal asks me whether or not I want to delete the song.
+    * If yes, the page refreshes with the song in question no longer there.
+    * If no, I am redirected back to the page with nothing changed. 
+
 ***
 
 # Playlists ("/")
+As both a regular user and an artist creator, I can create, view, and ____ my own playlists.
