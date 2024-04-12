@@ -59,4 +59,4 @@ _`song_id` references `songs` table_
 
 ## Database Schema Diagram   
 
-![Database Schema](https://cdn.discordapp.com/attachments/1227376650560339969/1228485906038521907/image.png?ex=662c37a8&is=6619c2a8&hm=38e954629856b2f35731fc6d68063368b9eac793b7491f543d78646328e1dc6e&)
+![Database Schema](https://discord.com/channels/@me/1227376650560339969/1228485906151903234)
