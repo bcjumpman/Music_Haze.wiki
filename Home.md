@@ -1,10 +1,10 @@
-Welcome to the Group_Python_Project wiki!
+Welcome to the Group_Python_Project Wiki!
 
-Brought to you by Austin, Kiante and Brian.
+Brought to you by Austin, Kiante, and Brian.
 
 # Feature List
 
-Music Haze, is a SoundCloud clone audio streaming service that enables its users to upload, promote, and share audio.
+MusicHaze is a SoundCloud clone audio streaming service that allows its users to upload, promote, and share audio.
 
 ## Songs
 
@@ -25,9 +25,3 @@ Music Haze, is a SoundCloud clone audio streaming service that enables its users
 * **CREATE**: Users should be able to like a song.
 * **READ**: Users should be able to view the number of likes on a song.
 * **DELETE**: Users should be able to unlike a song.
-
-## Playlists
-
-* **CREATE**: Users should be able to add a song to one of their playlists.
-* **READ**: Users should be able to view all of their playlists.
-* **DELETE**: Users should be able to remove a song from a playlist.
