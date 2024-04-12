@@ -56,8 +56,6 @@ _`song_id` references `songs` table_
 _`user_id` references `users` table_ <br>
 _`song_id` references `songs` table_
 
-***
-
 
 ## Database Schema Diagram   
 
