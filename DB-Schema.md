@@ -58,30 +58,6 @@ _`song_id` references `songs` table_
 
 ***
 
-## Playlists
-* `id`: Integer, primary key
-* `user_id`: Integer, foreign key
-* `name`: String, not null, unique
-* `created_at`: Datetime, not null
-* `updated_at`: Datetime, not null
-
-_`user_id` references `users` table_
-
-***
-
-## Playlist_songs
-* `id`: Integer, primary key
-* `playlist_id`: Integer, foreign key
-* `song_id`: Integer, foreign key
-* `order`: Integer
-* `created_at`: Datetime, not null
-* `updated_at`: Datetime, not null
-
-_`playlist_id` references `playlists` table_ <br>
-_`song_id` references `songs` table_
-
-***
-
 
 ## Database Schema Diagram   
 
