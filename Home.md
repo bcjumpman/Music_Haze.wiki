@@ -8,7 +8,7 @@ MusicHaze is a SoundCloud clone audio streaming service that allows its users to
 
 ## User Profiles
 
-* **CREATE**: New users will be able to create a new profile
+* **CREATE**: New users will be able to create a new profile.
 * **READ**: Users can view their profile details.
 * **UPDATE**: Users can update their profile details.
 * **DELETE**: Users can delete their profile.
