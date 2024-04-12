@@ -7,12 +7,12 @@
 * `password`: String, not null
 * `first_name`: String, not null
 * `last_name`: String, not null
-* `is_artist`: Boolean, not null
-* `artist_name`: String, not null, unique
-* `artist_country`: String, not null
-* `artist_bio`: Text, not null
-* `created_at`: Datetime, not null
-* `updated_at`: Datetime, not null
+* `is_artist`: Boolean
+* `artist_name`: String, unique
+* `artist_country`: String
+* `artist_bio`: Text
+* `created_at`: Datetime
+* `updated_at`: Datetime
 
 ***
 
