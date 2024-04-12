@@ -59,4 +59,4 @@ _`song_id` references `songs` table_
 
 ## Database Schema Diagram   
 
-![Database Schema](https://discord.com/channels/@me/1227376650560339969/1228485906151903234)
+![image](https://github.com/bcjumpman/Music_Haze/assets/29231908/77994730-813b-41bd-b0e5-793def1f2336)
